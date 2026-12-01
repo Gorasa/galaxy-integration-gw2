@@ -44,6 +44,10 @@ Plugin logs are written to `%programdata%\GOG.com\Galaxy\logs\` (file name start
 
 ## Changelog
 
+### 0.6.1
+
+* Updated achievements DB: 4 added, 0 changed, 0 removed
+
 ### 0.6.0
 
 * Support for GOG Galaxy 2.1+ (64-bit, Python 3.13): updated `galaxy.plugin.api` to 0.71 and `aiohttp` to 3.14

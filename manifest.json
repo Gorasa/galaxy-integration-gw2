@@ -2,7 +2,7 @@
     "name": "Galaxy Guild Wars 2 plugin",
     "platform": "gw2",
     "guid": "637b1fd4-b1d0-4de8-9bf6-757e639807f3",
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "Guild Wars 2 integration for GOG Galaxy 2.1+ (64-bit)",
     "author": "Mikhail Paulyshka",
     "email": "me@mixaill.tk",
