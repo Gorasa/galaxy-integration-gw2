@@ -47,6 +47,7 @@ Plugin logs are written to `%programdata%\GOG.com\Galaxy\logs\` (file name start
 ### 0.6.1
 
 * Updated achievements DB: 4 added, 0 changed, 0 removed
+* Updated achievements DB: 268 added, 0 changed, 0 removed
 
 ### 0.6.0
 
